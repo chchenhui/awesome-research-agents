@@ -187,6 +187,7 @@ Open-Ended Scientific Discovery.
 - [CAJAL](https://github.com/Agnuxo1/CAJAL): Local-first scientific paper generator powered by fine-tuned LLMs (4B-9B). Produces structured IMRaD drafts with simulated peer review and optional online citation lookup via arXiv/CrossRef.
 - [DisconfirmAI](https://disconfirmai.com/en): a hosted research workspace for investors that collects counter-evidence before a thesis is accepted. It covers daily reading of public sources, filing and data deep dives, and condition-based alerts.
 - [AI Science Tracker](https://github.com/marcello-pichini/ai-science-tracker): open catalog of AI-enabled scientific discoveries, each linked to its original source with an evidence level. Includes a free read-only remote MCP server (https://mcp.aisciencetracker.org/mcp) so research agents can search discoveries and open research problems.
+- [AION](https://github.com/ztxtech/aion): a time-series research harness for forecasting experiments: agent workers run through Orca while AION keeps the research checks and the evidence for each result.
 
 
 ## Benchmarks
