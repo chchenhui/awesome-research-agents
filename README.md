@@ -188,6 +188,7 @@ Open-Ended Scientific Discovery.
 - [DisconfirmAI](https://disconfirmai.com/en): a hosted research workspace for investors that collects counter-evidence before a thesis is accepted. It covers daily reading of public sources, filing and data deep dives, and condition-based alerts.
 - [AI Science Tracker](https://github.com/marcello-pichini/ai-science-tracker): open catalog of AI-enabled scientific discoveries, each linked to its original source with an evidence level. Includes a free read-only remote MCP server (https://mcp.aisciencetracker.org/mcp) so research agents can search discoveries and open research problems.
 - [AION](https://github.com/ztxtech/aion): a time-series research harness for forecasting experiments: agent workers run through Orca while AION keeps the research checks and the evidence for each result.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): open CC-BY-4.0 15-language clinical knowledge base with 5 installable `SKILL.md` agent skills (including `medical-qa-research`), 16 WHO Asia-Pacific health calculators, and a free keyless read-only remote MCP server (`https://healthvietnam.com/mcp`) for educational medical and clinical-methodology research.
 
 
 ## Benchmarks
