@@ -138,6 +138,14 @@ format:
   - Patrick Tser Jern Kon, Jiachen Liu, Xinyi Zhu, Qiuyi Ding, Jingjia Peng, Jiarong Xing, Yibo Huang, Yiming Qiu, Jayanth Srinivasa, Myungjin Lee, Mosharaf Chowdhury, Matei Zaharia, Ang Chen
 - [Jun 2025] [ResearchCodeBench: Benchmarking LLMs on Implementing Novel Machine Learning Research Code](https://arxiv.org/pdf/2506.02314)
   - Tianyu Hua, Harper Hua, Violet Xiang, Benjamin Klieger, Sang T. Truong, Weixin Liang, Fan-Yun Sun, Nick Haber
+- [May 2026] [SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents](https://arxiv.org/pdf/2605.21384)
+  - Bingchen Zhao, Dhruv Srikanth, Yuxiang Wu, Zhengyao Jiang
+  - https://github.com/WecoAI/SpecBench
+- [Sep 2026] [AutoData: Agentic Search for Pre-training Data Selection](https://arxiv.org/pdf/2609.19754)
+  - Yan Meng, Dhruv Srikanth, Bingchen Zhao, Zhengyao Jiang, Yuxiang Wu
+  - https://github.com/WecoAI/AutoData
+- [Sep 2026] [Recursive self-improvement of AI research agents](https://arxiv.org/pdf/2609.26457)
+  - Dhruv Srikanth, Bingchen Zhao, Dixing Xu, Yuxiang Wu, Zhengyao Jiang
 
 ### Paper Writing & Presentation
 - [Jun 2024] [Let’s Get to the Point: LLM-Supported Planning, Drafting, and Revising of Research-Paper Blog Posts](https://arxiv.org/pdf/2406.10370v1)
