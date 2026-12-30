@@ -49,6 +49,8 @@ format:
 - [Apr 2025] [Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning](https://arxiv.org/pdf/2504.17192)
   - Minju Seo, Jinheon Baek, Seongyun Lee, Sung Ju Hwang
   - https://github.com/going-doer/Paper2Code
+- [Apr 2025] [OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/pdf/2504.16918)
+  - Raghav Thind, Youran Sun, Ling Liang, Haizhao Yang
 - [Apr 2025] [LLM-SRBench: A New Benchmark for Scientific Equation Discovery with Large Language Models](https://arxiv.org/pdf/2504.10415)
   - Parshin Shojaee, Ngoc-Hieu Nguyen, Kazem Meidani, Amir Barati Farimani, Khoa D Doan, Chandan K Reddy
   - https://github.com/deep-symbolic-mathematics/llm-srbench
@@ -63,6 +65,9 @@ format:
   - Shashwat Goel, Rishi Hazra, Dulhan Jayalath, Timon Willi, Parag Jain, William F. Shen, Ilias Leontiadis, Francesco Barbieri, Yoram Bachrach, Jonas Geiping, Chenxi Whitehouse
 - [Feb 2026] [PreScience: A Benchmark for Forecasting Scientific Contributions](https://arxiv.org/pdf/2602.20459)
   - Anirudh Ajith, Amanpreet Singh, Jay DeYoung, Nadav Kunievsky, Austin C. Kozlowski, Oyvind Tafjord, James Evans, Daniel S. Weld, Tom Hope, Doug Downey
+- [Feb 2026] [AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/pdf/2602.17607)
+  - Jianda Du, Youran Sun, Haizhao Yang
+  - https://github.com/Daviddjddu/Autonumerics
 - [May 2026] [RMA: an Agentic System for Research-Level Mathematical Problems](https://arxiv.org/pdf/2605.22875)
   - Zelin Zhao, Bo Yuan, Jaemoo Choi, Yongxin Chen
 - [Jun 2026] [Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy](https://arxiv.org/pdf/2606.24177)
@@ -207,3 +212,4 @@ Open-Ended Scientific Discovery.
 - [REFUTE](https://huggingface.co/datasets/BGPT-OFFICIAL/refute) — Apache-2.0 benchmark for scientific critique & epistemic calibration on recent (2025–2026) science summaries; separates critique skill from calibrated truthfulness (falsification, limitations, overclaims, missing-evidence refusal, calibration, planted-flaw detection). [Leaderboard](https://huggingface.co/spaces/BGPT-OFFICIAL/refute-leaderboard) · [Report](https://huggingface.co/datasets/BGPT-OFFICIAL/refute/blob/main/TECHNICAL_REPORT.md) · [Integrators](https://huggingface.co/datasets/BGPT-OFFICIAL/refute/blob/main/INTEGRATORS.md)
 - [YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark) — benchmark harness for coding-agent task evaluation: task prompts and workflow runs execute in private fresh-repository attempt workspaces, with retained evidence, evaluator provenance, and blinded per-step judging.
 - [SciΠvot](https://github.com/AutoResearch-Factory/SciPIvot) — 248 PI-judgment questions from senior researchers' corrections of LLM agents in 26 real projects across 6 fields; 4 of 5 frontier models score below random. [Paper](https://arxiv.org/abs/2610.21082)
+- [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap) — PerspectiveGap is the first benchmark for multi-agent orchestration prompt writing. It has 110 scenarios across 10 loop topologies; 33 commercial models reach an average combined pass rate of 17.2%. [Paper](https://arxiv.org/abs/2606.08878)
